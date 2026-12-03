@@ -70,10 +70,8 @@ Kottayam, Kerala, India
 
 ## 📫 Connect With Me
 
-- **GitHub:** [Your GitHub Profile](https://github.com/)
-- **LinkedIn:** Add your LinkedIn profile
-- **Email:** Add your institutional email
-- **Google Scholar:** Add your Google Scholar profile
+- **GitHub:** [Your GitHub Profile](https://github.com/derinraju)
+- **Email:** derin.raju@saintgits.org
 
 ---
 
